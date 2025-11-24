@@ -1,0 +1,263 @@
+:root {
+  --red-900:#8e0000;
+  --red-700:#c62828;
+  --red-400:#ff5252;
+  --bg:#f9f9f9;
+  --text:#111111;
+  --muted:#555555;
+  --container:1100px;
+  --radius:12px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body {
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color:var(--text);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container {
+  max-width:var(--container);
+  margin:0 auto;
+  padding:2rem;
+}
+
+/* --- Header --- */
+.site-header {
+  background:linear-gradient(180deg, rgba(198,40,40,0.12), transparent);
+  border-bottom:4px solid rgba(198,40,40,0.08);
+}
+
+.header-inner {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.brand {
+  font-weight:800;
+  letter-spacing:1px;
+  color:var(--red-900);
+  text-decoration:none;
+  font-size:1.25rem;
+}
+.brand span{color:var(--red-700)}
+
+.main-nav {
+  display:flex;
+  gap:1rem;
+  align-items:center;
+}
+
+.main-nav a {
+  color:var(--text);
+  text-decoration:none;
+  padding:0.4rem 0.6rem;
+  border-radius:8px;
+}
+
+.main-nav a.cta {
+  background:var(--red-700);
+  color:#fff;
+}
+
+.nav-toggle {
+  display:none;
+  background:none;
+  border:0;
+}
+
+.nav-toggle span {
+  display:block;
+  width:22px;
+  height:2px;
+  background:var(--text);
+  margin:4px 0;
+}
+
+/* --- Hero --- */
+.hero {
+  padding:3rem 0;
+  /* ruta ajustada: css está en /css, imágenes en /IMG */
+  background-image: url('../IMG/Gemini_Generated_Image_91jdk91jdk91jdk9.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1fr 420px;
+  gap:2rem;
+  align-items:center;
+}
+
+.hero-text h1 {
+  font-size:2rem;
+  margin:0 0 0.5rem;
+}
+
+.hero-text p {
+  color:var(--muted);
+  margin-bottom:1rem;
+}
+
+.btn {
+  display:inline-block;
+  padding:0.65rem 1rem;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.btn.primary {background:var(--red-700);color:#fff}
+.btn.ghost {background:transparent;border:2px solid var(--red-700);color:var(--red-700)}
+
+/* --- Cards --- */
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem;
+  margin-top:1rem;
+}
+
+.card {
+  background:#fff;
+  padding:1.25rem;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(17,17,17,0.06);
+}
+
+.card h3 {margin-top:0}
+
+/* --- Sections --- */
+.history, .mission-vision, .values {
+  background:transparent;
+  padding:2rem 0;
+}
+
+.mission-vision {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2rem;
+}
+
+.values ul {
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+.values li {
+  background:#fff;
+  padding:0.9rem;
+  border-radius:10px;
+  margin-bottom:0.6rem;
+  box-shadow:0 6px 14px rgba(17,17,17,0.04);
+}
+
+/* --- Contacto --- */
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 320px;
+  gap:1.25rem;
+}
+
+.contact-form {
+  background:#fff;
+  padding:1rem;
+  border-radius:10px;
+  box-shadow:0 8px 20px rgba(17,17,17,0.06);
+}
+
+.contact-form label {
+  display:block;
+  margin:0.5rem 0 0.25rem;
+  font-weight:600;
+}
+
+.contact-form input, .contact-form textarea {
+  width:100%;
+  padding:0.6rem;
+  border-radius:8px;
+  border:1px solid #e6e6e6;
+}
+
+.contact-info {
+  background:#fff;
+  padding:1rem;
+  border-radius:10px;
+  box-shadow:0 8px 20px rgba(17,17,17,0.06);
+}
+
+.small-cta {margin-top:1rem}
+
+/* --- Footer --- */
+.site-footer {
+  border-top:1px solid rgba(0,0,0,0.06);
+  padding:1rem 0;
+  margin-top:2rem;
+}
+
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.footer-inner nav a {
+  margin-left:1rem;
+  color:var(--muted);
+  text-decoration:none;
+}
+
+.lead {color:var(--muted)}
+
+/* --- Responsive --- */
+@media (max-width:900px) {
+  .hero-grid {grid-template-columns:1fr}
+  .cards {grid-template-columns:1fr}
+  .mission-vision {grid-template-columns:1fr}
+  .contact-grid {grid-template-columns:1fr}
+  .nav-toggle {display:block}
+  .main-nav {
+    position:fixed;
+    right:0;
+    top:68px;
+    background:#fff;
+    padding:1rem;
+    border-radius:12px;
+    box-shadow:0 10px 30px rgba(17,17,17,0.08);
+    transform:translateX(110%);
+    transition:transform 0.25s ease;
+    flex-direction:column;
+  }
+  .main-nav.open {transform:translateX(0)}
+}
+
+a:focus, button:focus, input:focus, textarea:focus {
+  outline:3px solid rgba(198,40,40,0.18);
+  outline-offset:2px;
+}
+.foto-taller {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 0;
+  overflow: hidden; /* evita desbordes si usas altura fija */
+}
+
+/* Variante responsive: imagen centrada y con ancho máximo */
+.foto-taller img {
+  width: 100%;
+  max-width: 1200px; /* ajusta según prefieras */
+  height: auto;
+  display: block;
+  border-radius: 8px; /* opcional */
+}

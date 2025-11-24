@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moto David — Taller y Almacén de Motocicletas</title>
+
+  <link rel="stylesheet" href="css/marcas.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">MOTO <span>DAVID</span></a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">INICIO</a>
+        <a href="empresa.html">EMPRESA</a>
+        <a href="servicios.html">SERVICIOS</a>
+        <a href="productos.html">PRODUCTOS</a>
+        <a href="marcas.html">MARCAS</a>
+        <a class="cta" href="#contacto">Contacto</a>
+      </nav>
+      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Mantenimiento y repuestos de confianza para tu moto</h1>
+          <p>En <strong>Moto David</strong> combinamos experiencia, piezas de calidad y atención cercana para que vuelvas a la carretera con seguridad.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#contacto">Pedir cita</a>
+           
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <h1 class="MARCAS-MERCADO">MARCAS DEL MERCADO</h1>
+
+    <ul class="lista-imagenes">
+      <li><img src="IMG/Repuesto-yamaha-mundimotos_220x.avif" alt="Yamaha"></li>
+      <li><img src="IMG/Repuestos-Akt-Original_220x.avif" alt="Akt"></li>
+      <li><img src="IMG/Repuestos-Auteco-Original_220x.avif" alt="Auteco"></li>
+      <li><img src="IMG/Repuestos-Bajaj-Original_220x.avif" alt="Bajaj"></li>
+      <li><img src="IMG/Repuestos-Honda-Original_220x.avif" alt="Honda"></li>
+      <li><img src="IMG/Repuestos-suzuki-original_220x.webp" alt="Suzuki"></li>
+    </ul>
+
+    <section id="contacto" class="container contact">
+      <h2>Contacto</h2>
+      <p class="lead">¿Listo para agendar tu servicio o necesitas un repuesto? Contáctanos.</p>
+      <div class="contact-grid">
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" type="text" required>
+
+          <label for="phone">Teléfono</label>
+          <input id="phone" name="phone" type="tel" required>
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button class="btn primary" type="submit">Enviar</button>
+        </form>
+
+        <div class="contact-info">
+          <h3>Moto David</h3>
+          <p><strong>Dirección:</strong> Calle 51a # 70-103, San Antonio de Prado</p>
+          <p><strong>Tel:</strong> +34 3226332383</p>
+          <p><strong>Horario:</strong> Lun–Sáb 9:00–19:00</p>
+          <div class="small-cta">
+            <a class="btn ghost" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Moto David — Taller y almacén de motocicletas. Todos los derechos reservados.</p>
+      <nav>
+        <a href="#">Aviso legal</a>
+        <a href="#">Política de privacidad</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.main-nav');
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+      navToggle.setAttribute('aria-expanded', !expanded);
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moto David — Taller y Almacén de Motocicletas</title>
+
+  <!-- cargamos estilos externos -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <section>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">MOTO <span>DAVID</span></a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">INICIO</a>
+        <a href="empresa.html">EMPRESA</a>
+        <a href="servicios.html">SERVICIOS</a>
+        <a href="productos.html">PRODUCTOS</a>
+        <a href="marcas.html">MARCAS</a>
+        <a class="cta" href="#contacto">Contacto</a>
+      </nav>
+      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  </section>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          
+          <h1>Mantenimiento y repuestos de confianza para tu moto</h1>
+          <p>En <strong>Moto David</strong> combinamos experiencia, piezas de calidad y atención cercana para que vuelvas a la carretera con seguridad.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#contacto">Pedir cita</a>
+            
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="container services">
+      <h2>Nuestros servicios</h2>
+      <p class="lead">Repuestos, mantenimiento y soluciones rápidas para todo tipo de motocicletas.</p>
+      <div class="cards">
+        <article class="card-1">
+          <h3>Almacén de repuestos</h3>
+          <p>Amplio stock de repuestos originales y genéricos: frenos, filtros, llantas, baterías y más.</p>
+        </article>
+        <article class="card-2">
+          <h3>Taller mecánico</h3>
+          <p>Reparaciones, revisiones, puesta a punto y diagnóstico con herramientas modernas.</p>
+        </article>
+        <article class="card-3">
+          <h3>Personalización</h3>
+          <p>Accesorios y trabajos de personalización: escapes, suspensiones y ajustes a medida.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion-anuncios">
+  <div class="anuncio-left">
+    <img src="IMG/Gemini_Generated_Image_iqeq61iqeq61iqeq.png" alt="Anuncio izquierda">
+  </div>
+
+  
+  <div class="seccion-video">
+ <video src="IMG/Taka Higashino).mp4" autoplay muted loop playsinline></video>
+  </div>
+
+  <div class="anuncio-right">
+    <img src="IMG/Gemini_Generated_Image_1aisho1aisho1ais.png" alt="Anuncio derecha">
+  </div>
+</section>
+
+    <section id="contacto" class="container contact">
+      <h2>Contacto</h2>
+      <p class="lead">¿Listo para agendar tu servicio o necesitas un repuesto? Contáctanos.</p>
+      <div class="contact-grid">
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" type="text" required>
+
+          <label for="phone">Teléfono</label>
+          <input id="phone" name="phone" type="tel" required>
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button class="btn primary" type="submit">Enviar</button>
+        </form>
+
+        <div class="contact-info">
+          <h3>Moto David</h3>
+          <p><strong>Dirección:</strong> Calle 51a # 70-103, San antonio de prado</p>
+          <p><strong>Tel:</strong> +34 3226332383</p>
+          <p><strong>Horario:</strong> Lun–Sáb 9:00–19:00</p>
+          <div class="small-cta">
+            <a class="btn ghost" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="mapa">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.6652424545096!2d-75.65341649051557!3d6.1755505270854245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4681a4624a1e1b%3A0x6024eea04aa22c74!2sMD%20MOTODAVID!5e0!3m2!1ses!2sco!4v1763556661856!5m2!1ses!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Moto David — Taller y almacén de motocicletas. Todos los derechos reservados.</p>
+      <nav>
+        <a href="#">Aviso legal</a>
+        <a href="#">Política de privacidad</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.main-nav');
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+      navToggle.setAttribute('aria-expanded', !expanded);
+      nav.classList.toggle('open');
+    });
+  </script>
+  <a href="https://wa.me/573147350515" class="btn-whatsapp" target="_blank">
+  <img src="IMG/WhatsApp.svg.webp" alt="WhatsApp">
+</a>
+
+</body>
+</html>

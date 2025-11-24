@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moto David — Taller y Almacén de Motocicletas</title>
+
+  <!-- styles moved to css/styles.css -->
+  <link rel="stylesheet" href="css/empresa.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">MOTO <span>DAVID</span></a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html">INICIO</a>
+        <a href="empresa.html">EMPRESA</a>
+        <a href="servicios.html">SERVICIOS</a>
+        <a href="productos.html">PRODUCTOS</a>
+        <a href="marcas.html">MARCAS</a>
+        <a class="cta" href="#contacto">Contacto</a>
+      </nav>
+      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="foto-taller">
+      <img src="IMG/taller_Honda-PG.jpg" alt="">
+    </section>
+   
+    <section id="historia" class="container history">
+      
+      <h2>Historia</h2>
+      <p>Somos Moto David: Nuestro taller nació con la idea de crear un espacio donde los motociclistas pudieran encontrar todo en un mismo lugar: repuestos originales, accesorios de calidad y un servicio técnico profesional.Con el tiempo, gracias a la confianza de nuestros clientes, crecimos hasta convertirnos en un referente local, manteniendo siempre la misma pasión por las motos y el compromiso con la excelencia.
+      </p>
+      
+    </section>
+
+    <section id="mision" class="container mission-vision">
+      <div>
+        <h2>Misión</h2>
+        <p>Qué hacemos: Ofrecemos productos y servicios mecánicos especializados para motocicletas de todas las marcas.
+        Cómo lo hacemos: A través de un equipo calificado, herramientas modernas y atención personalizada.
+        Para quién lo hacemos: Para motociclistas que buscan confianza, rendimiento y seguridad en su vehículo.
+        </p>
+      </div>
+      <div>
+        <h2 id="vision">Visión</h2>
+        <p>Convertirnos en el taller y almacén de motocicletas más confiable y recomendado de la zona, reconocidos por nuestra excelencia en el servicio, la innovación en soluciones mecánicas y la atención cercana a cada cliente.Queremos ser un referente para la comunidad motera, impulsando una cultura de seguridad, calidad y pasión por las dos ruedas.
+        </p>
+      </div>
+    </section>
+
+    <section id="valores" class="container values">
+      <h2>Valores</h2>
+      <ul>
+        <li><strong>Pasión:</strong> Vivimos y respiramos el mundo de las motos.</li>
+        <li><strong>Calidad:</strong>Trabajamos con los mejores productos y técnicas. </li>
+        <li><strong>Honestidad:</strong> Ofrecemos diagnósticos y precios justos.</li>
+        <li><strong>Compromiso:</strong> Cumplimos con nuestros clientes y sus necesidades</li>
+     
+      </ul>
+    </section>
+
+    <section id="contacto" class="container contact">
+      <h2>Contacto</h2>
+      <p class="lead">¿Listo para agendar tu servicio o necesitas un repuesto? Contáctanos.</p>
+      <div class="contact-grid">
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" type="text" required>
+
+          <label for="phone">Teléfono</label>
+          <input id="phone" name="phone" type="tel" required>
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button class="btn primary" type="submit">Enviar</button>
+        </form>
+
+        <div class="contact-info">
+          <h3>Moto David</h3>
+          <p><strong>Dirección:</strong> Calle 51a # 70-103, San antonio de prado</p>
+          <p><strong>Tel:</strong> +34 3226332383</p>
+          <p><strong>Horario:</strong> Lun–Sáb 9:00–19:00</p>
+          <div class="small-cta">
+            <a class="btn ghost" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Moto David — Taller y almacén de motocicletas. Todos los derechos reservados.</p>
+      <nav>
+        <a href="#">Aviso legal</a>
+        <a href="#">Política de privacidad</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.main-nav');
+    navToggle.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
+      navToggle.setAttribute('aria-expanded', !expanded);
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
